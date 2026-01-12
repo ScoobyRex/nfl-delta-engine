@@ -1,0 +1,11 @@
+.env
+secret.key
+nfl_ai_models.pkl
+nfl_team_stats.csv
+nfl_history.db
+predictor_system.log
+.last_run_metadata.json
+vegas_cache.json
+__pycache__/
+.idea/
+venv/
